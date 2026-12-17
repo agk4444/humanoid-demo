@@ -460,3 +460,7 @@ humanoid-demo/
   pairing, commands, custom commands, `send-user-msg`. Quoted above.
 * Otto robot (open-source biped this build is modelled on) —
   search "Otto robot DIY" for STL files and kits.
+
+## Owner / License
+
+Built by Gopi (AGK Fire Inc). Copyright (c) 2026 AGK FIRE INC — see [LICENSE](LICENSE) (Elastic License 2.0).
