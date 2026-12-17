@@ -1,0 +1,1 @@
+{"description":"Run the humanoid robot's full demo routine: greet, walk, turn, wave, nod and dance.","exec":["/usr/local/bin/robot-cmd","demo"],"timeout_ms":120000}

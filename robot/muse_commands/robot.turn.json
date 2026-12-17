@@ -1,0 +1,1 @@
+{"description":"Turn the humanoid robot in place.","exec":["/usr/local/bin/robot-cmd","turn"],"optional":{"steps":{"description":"Number of pivot steps, 1 to 4.","type":"integer"}},"required":{"direction":{"description":"'left' or 'right'.","type":"string"}},"timeout_ms":60000}

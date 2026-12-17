@@ -1,0 +1,1 @@
+{"description":"Make the humanoid robot walk forward.","exec":["/usr/local/bin/robot-cmd","walk"],"required":{"steps":{"description":"Number of steps to take, 1 to 10.","type":"integer"}},"timeout_ms":60000}

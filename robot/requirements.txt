@@ -1,0 +1,8 @@
+# Python dependencies for the humanoid demo robot.
+# Install on the Pi with:  pip install -r robot/requirements.txt
+# (On Raspberry Pi OS Bookworm or later, use a venv or --break-system-packages.)
+adafruit-circuitpython-servokit
+
+# Optional, for the best-quality voice (Piper TTS). The say module falls back
+# to espeak-ng, then to printing, if Piper is not installed.
+# piper-tts

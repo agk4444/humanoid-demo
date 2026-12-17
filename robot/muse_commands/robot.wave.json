@@ -1,0 +1,1 @@
+{"description":"Make the humanoid robot raise its right arm and wave hello.","exec":["/usr/local/bin/robot-cmd","wave"],"timeout_ms":30000}

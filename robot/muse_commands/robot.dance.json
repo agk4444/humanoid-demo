@@ -1,0 +1,1 @@
+{"description":"Make the humanoid robot do a short dance.","exec":["/usr/local/bin/robot-cmd","dance"],"timeout_ms":60000}

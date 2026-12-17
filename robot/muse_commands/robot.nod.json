@@ -1,0 +1,1 @@
+{"description":"Make the humanoid robot nod its head twice.","exec":["/usr/local/bin/robot-cmd","nod"],"timeout_ms":30000}

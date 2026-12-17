@@ -1,0 +1,1 @@
+{"description":"Make the humanoid robot say a line out loud on its speaker.","exec":["/usr/local/bin/robot-cmd","say"],"required":{"text":{"description":"The exact sentence the robot should say.","type":"string"}},"timeout_ms":30000}
